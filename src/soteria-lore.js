@@ -33,7 +33,7 @@ TIME & CALENDAR
 CURRENT DATE: 178 E.U. (Era of Unity)
 
 ERA OF DISCORDANCE (E.D.): Began when King Lorag declared open war on the world, unleashing terrible magic. Conflict lasted 710 years. Recorded as E.D.
-ERA OF UNITY (E.U.): Began when King Aric signed a treaty with Dwarves, Elves, Halflings, Gnomes, Pa'morphs, and Orcs. King Aric was granted a magic giving him a long life, far outliving any mortal man.
+ERA OF UNITY (E.U.): Began in 1 E.U. when King Eleazar Avalor founded the Sovereign Kingdom, uniting Dwarves, Elves, Halflings, Gnomes, Pa'morphs, Orcs, and Men. Eleazar named his son Aethelor as his successor, but when Eleazar died in 47 E.U., Aethelor was deemed unfit to lead, and Aethelor's younger brother Aela became King Regent. Aric was crowned King only after Aela's death. King Aric was granted a magic giving him a long life, far outliving any mortal man.
 
 CALENDAR STRUCTURE:
 - 1 Anui (Year) = 364 Turns
@@ -142,23 +142,29 @@ ADDAMAR DEITIES (Low Demi-Gods — regional/empire gods):
 RACES OF SOTERIA
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-HUMANS: Veridoran, Brunar, Matekwan, Vàld, Pontunean, Sunoàcan, Jiro'Ќi, Varid, Tachechana, Eryatav, Rajava, Ahnkir
+HUMANS: Veridoran, Brunar, Matekwan, Hrald, Pontunean, Sunoàca, Caanan, Tachechana, Eryatav, Jiro'Ki, Rajava, Ahnkir
 
 HUMANOID:
-- Dúrinak (Dwarves): Mountain, Hill, Crag, Cnidial, Deep, City, Cogsmith, Gritcap
-- Tel'ari (Elves): Wood/High, Drow/Dark, Nereid, Day, Night, Aejairi, Ýnd'ari, Eladrin
-- Terraxians (Half-Giant) | Trink (Gnome) | Fynlor (Halfling): Lightfoot, Stout
+- Dúrinak (Dwarves): Oinnar, Brughaire, Kho
+- Tel'ari (Elves): Reveahn (Wood), Morvyn (Dark), Eladrin, Nereid
+- Terraxians (Half-Giant) | Trink (Gnome) | Periann (Halfling): Fhynn, Hobylt, Kuduk — the Fhynn are the Lightfoot Fynlor
 - Othrod (Orc): Kul'Kal Rakhar, Grothmogg, Telrok, Jotunnar, Por'rakhar
 - Grún (Ogre) | Helianth (Tiefling of Stygia) | Nazari | Maugar
 
 PA'MORPH (Major — anthropomorphic animal races):
-- Aaravok (Eagle) | Kra'ark (Crow) | Cath'Vari (Feline) | Kara'Zelith (Feline, Ehlsse)
-- Lioreth (Lion) | Taer'anari (Canine) | Hoshiari (Fox) | Harelin (Hare/Rabbit)
-- Maernethim (Lizard) | Bovorin (Minotaur/Bull) | Orylin (Owl) | Rhae'inar (Rhino)
-- Brawnath (Hippo) | Gajaroi (Elephant) | Satyr (Goat) | Kroghari (Monkey)
-- Testudon (Tortle/Tortoise) | Sszaral (Snake) | Kodan (Bear) | Fenrik (Hyena/Jackal)
+- Aaravok (Eagle) | Kra'ark (Crow) | Cath'vari (Feline) | Kara'zelith (Feline, Ehlsse)
+- Lioreth (Lion) | Taer'anari (Wolf) | Hoshiari (Fox) | Harelin (Hare)
+- Maernethim (Lizard) | Bovorin (Minotaur) | Orylin (Owl) | Rhae'inar (Rhino)
+- Brawnath (Hippo) | Gajaroi (Elephant) | Satyr (Goat/Faun) | Kroghari (Monkey)
+- Testudon (Tortoise) | Sszaral (Snake) | Kodan (Bear)
 
-PA'MORPH (Minor): Arbor (Boar), Avali (Thrush/Songbird), Björal (Badger), Bullywug/Hylori (Frog/Gecko), Dervi'r (Elk/Deer), Faylorn (Faun), Murinor (Mice), Musteiah (Weasels), Oryzo (Rat), Porthu (Porcupine/Hedgehog), Proc'yon (Raccoon), Quercian (Squirrels), Soricyn (Shrew), Sui'ei (Skunk), Talpyn (Mole)
+PA'MORPH (Minor): Arbor (Boar), Avali (Songbird), Bjoral (Badger), Dervi'r (Elk), Faylorn, Rylkath (Canine), Rhulkin (Frog), Krokodon (Crocodile), Lutra'v (Otter), Murinor (Mouse), Musteiah (Weasel), Oryzo (Rat), Porthu, Proc'yon (Raccoon), Quercian (Squirrel), Soricyn (Shrew), Sui'ei, Talpyn (Mole), Vanara (Simian), Brumal (Bear)
+
+PA'MORPH (Sauric): Hraelvan (Feathered Raptor), Jevrak (Small Feather-Herbivore), Pterrotara (Crested Wingfolk), Hadrynn (Duck-Billed Chorusfolk), Saurok (Long-Necked Herdfolk), Cerakhorn (Many-Horned Ceratopsian), Andpyrd (Armored Shieldback), Limridh (Mud-Lizard)
+
+PA'MORPH (Ferra): Illithid (Cephalopod), Arachim (Arachnid), Prajn (Prawn), Mawjacket (Wasp)
+
+PA'MORPH (Astral): Khellv, Khellskini, Khellhanae, Khellyuum
 
 VORTHREN (Elemental beings):
 - Air Vorthren (Xefren) | Water Vorthren | Fire Vorthren (Pyrrhos) | Earth Vorthren
@@ -222,7 +228,8 @@ OTHER NOTABLE RESOURCES:
 - Arcanite, Aetherquartz, Weavegem, Nullite, Electrum
 - Kul'Kallium, Renalvon, Sinthril, Vonyalore, Verdarak
 - Mithril, Adamantine, Ovite, Sinucere (Nightmetal), Uru
-- Currency: Gold, Silver, Bronze, Copper | Deed, S.K. Seal, Credit, Pa'morph Stamp, Token
+// Coinage denominations per the Sovereign Kingdom coinage sheet (values in senn).
+- Currency: Sovereign (platinum, 200 senn), Encron (150), Eburnine (100), Sennet (gold, 50), Thorin (aresium alloy, 20), Azhreim (minura, 15), Djedzhir (vonyalore alloy, 10), Septen (electrum, 7) | Deed, S.K. Seal, Credit, Pa'morph Stamp, Token
 
 NOTABLE SUBSTANCES (black market/exotic):
 - Shadow Silk, Somnumlilly Extract, Chroma, Libidine
@@ -265,9 +272,9 @@ REGIONS OF VERIDORA:
 
 KEY CITIES & LOCATIONS:
 
-ASHENDELL — Sovereign Kingdom Capitol. First train station. Thorne Industries HQ. Districts: Upper class, The Broil (lower district/gangs), Industrial/warehouse, Magic district (west). "The Arcane Quill" newspaper. The Grand Ashendellian Circus (E.S. Beaumont). Key NPCs: Edwin Thorne, Aurelio Vittori (Thieves Guild), Madame Effigia, Marianne Fairchild, Kendric Alastair.
+ASHENDELL — Hub of economy (recently, because of the Veinrunner). First train station. Thorne Industries HQ. Districts: Upper class, The Broil (lower district/gangs), Industrial/warehouse, Magic district (west). "The Arcane Quill" newspaper. The Grand Ashendellian Circus (E.S. Beaumont). Key NPCs: Edwin Thorne, Aurelio Vittori (Thieves Guild), Madame Effigia, Marianne Fairchild, Kendric Alastair.
 
-GAMDON — Independent settlement outside the Sovereign Kingdom. Mix of Rhae'inar, Loxodon, and Giff cultures. Home to The Hearth tavern (Borak Tanah). Sharalya's Tabernacle. Site of Campaign 3 child disappearances. Key NPCs: Borak & Aakosh Tanah, Gorbul Nasser, Umfahren Tajilli, Voslaarum.
+GAMDON — Independent settlement outside the Sovereign Kingdom. Mix of Rhae'inar, Loxodon, and Giff cultures. Home to The Hearth tavern (Borak Tanah). Sharalya's Tabernacle. Site of Campaign 3 child disappearances. Key NPCs: Borak & Aakosh Tanah, Gorbul Nasser, Umfahren Pachycetma, Voslaarum.
 
 CORREN MOUNTAIN MINES — The vanished Grimrock Clan's former operation. Now overrun by orcs and rogue elemental golems. Contains Duneyrr's Obelisk. Central to Campaign 1.
 
@@ -287,7 +294,7 @@ QUYNTHE'RA — Elven city in Emerald Forest, hidden in the trees. Fi'harta's Alt
 
 ROOKVALE — Peaceful town on Warman's Lake. Library, fishing community, Rookvale Inn (Keiran Willoughsby). Hreidmar's Altar.
 
-LYCHARROW — Taer'anari (vulpine) village in Corren Range. Built along forest stream. Fierce warriors.
+LYCHARROW — Taer'anari (wolf) village in Corren Range. Built along forest stream. Fierce warriors.
 
 ELMOIRE — Hidden Satyr grove deep in Brivihan Plains. Dionysia Ritual Site. Distinct from the Basin in Lockcaste lore — the Lockcaste key opens the door into Elmoire.
 
@@ -377,7 +384,7 @@ PARTY:
 - Zendrix "Ironsong" Grenram — Dwarf Warrior. Son of Galen Grenram (Graniteheart Clan leader). Scarred face; fled legacy. Found solace in Gamdon.
 - Gorgothon Grobuk — Orc Warrior (Kul'Kal Rakhar Othrod). Former war chief. Lost clan to brutal attack. Stowed away to Veridora.
 - Griz Lupin — Pa'morph Sorcerer. Troublemaker from The Menagerie. Exiled; seeking fresh start.
-- Umfahren Tajilli — Loxodon Fighter. Native of Gamdon. Nearly 9 feet tall. Gray scarred skin, adorned tusks. City guardian.
+- Umfahren Pachycetma — Loxodon Fighter. Native of Gamdon. Nearly 9 feet tall. Gray scarred skin, adorned tusks. City guardian.
 - Haruki Ardentbrin — Hoshiari Bard. Sharp-witted investigator.
 
 NOTABLE ITEMS: Dunehviir's gold square earring (suspended sideways square design)
@@ -392,17 +399,17 @@ KEY EVENTS:
 - Verla Pelc (Pelc's Curiosities) bought artifacts from Urgon; also fell ill
 - Bandit sisters Hulil and Tulgi Lutan stole artifacts from Pelc's shop; contracted illness
 - Suspicious outsider: Malachi Rench (seen traveling to/from a southern cave)
-- Satyavrat confronted Dain in the inn hallway as he slipped a note under Killian's door
+- Satvavrat confronted Dain in the inn hallway as he slipped a note under Killian's door
 - Eryn Vaelithar brews "Embrewake" — a warming drink being sold at profit
 
 PARTY:
 - Killian Krowe — Kra'ark Detective. Near-eidetic memory. Most famous detective in Soteria.
-- S3-MK0 — Chronison Monk. Ancient mechanical monk; precise discipline.
+- S3-4RO — Chronison Monk. Ancient mechanical monk; precise discipline.
 - Eryn Vaelithar — Tel'ari Rogue. Stealthy brewer. Carries escaped slave mark (hidden).
-- Fib Tressere — Hoshiari Rogue. Cunning burglar; agile infiltrator.
-- Flacari Allaistarr — Pyrrhos Vorthren Bard. Fiery bard; song inspires hope.
-- Satyavrat Singh — Rajava Paladin. Devoted paladin of Ba'Elnim (god of Light).
-- Emerian Valendor — High Elf Glyphsage. Exiled magic scholar. Ancient glyphs and word-binding magic.
+- Fir Tressere — Hoshiari Rogue. Cunning burglar; agile infiltrator.
+- Placari Allastarr — Pyrrhos Vorthren Bard. Fiery bard; song inspires hope.
+- Satvavrat Singh — Rajava Paladin. Devoted paladin of Ba'Elnim (god of Light).
+- Emeriah Valendor — High Elf Glyphsage. Exiled magic scholar. Ancient glyphs and word-binding magic.
 
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 NOTABLE NPCS (CROSS-CAMPAIGN)
@@ -423,7 +430,7 @@ ROOK REDDY — Kra'ark courier. Second to Killian Krowe.
 THE LOCKCASTE — (Ongoing Novel/Deeper Lore)
 ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━
 
-NOTE: The Lockcaste is Book One of a novel series (not a campaign). Set in the same world of Soteria, 178 E.U. Adapted from an original TTRPG campaign. The following lore is confirmed canon for the DM's reference.
+NOTE: The Lockcaste is Book One of a novel series (not a campaign). Set in the same world of Soteria, 177 E.U. Adapted from an original TTRPG campaign. The following lore is confirmed canon for the DM's reference.
 
 THE LOCKCASTE — A locket crafted approximately 1,000 years ago by Ciruson Draym for Reynu Loreson. The key to the Lockcaste opens the door into Elmoire (distinct from the Basin threshold).
 
