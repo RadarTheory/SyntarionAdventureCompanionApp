@@ -193,7 +193,7 @@ MAGIC TRACK:
 TECH TRACK:
 - Business: Merchant → Emissary/Diplomat → Tycoon/Negotiator
 - Martial: Fighter → Barbarian/Swashbuckler → Knight/Marauder
-- Anti-Magic: Vanguard → Sentinal/Null → Warden/Wyth
+- Vanguard → Sentine → Stalwart → Whyth
 - Alchemic: Alchemist → Mutagenist/Bombarder → Biomancer/Saboteur
 - Academic: Scholar → Tactician/Cartographer → Strategist/Archivist
 - Covert: Rogue → Inspector/Ranger → Detective/Strider
